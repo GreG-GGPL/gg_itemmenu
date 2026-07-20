@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GG Item Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" style="display: none;">
+        <!-- Obszar po lewej stronie działający jako strefa "Upuść tutaj, aby dodać do EQ" -->
+        <div id="drop-zone">
+            <div class="drop-message">Przeciągnij przedmiot tutaj, aby dodać go do ekwipunku</div>
+        </div>
+
+        <!-- Menu z przedmiotami po prawej stronie -->
+        <div id="menu-container">
+            <div class="menu-header">Lista Przedmiotów</div>
+            <div id="item-list">
+                <!-- Przedmioty będą generowane dynamicznie przez JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
